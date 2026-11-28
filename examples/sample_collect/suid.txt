@@ -1,0 +1,3 @@
+/usr/bin/sudo
+/usr/bin/passwd
+/usr/local/bin/custom-helper

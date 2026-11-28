@@ -1,0 +1,4 @@
+cron directories:
+drwxr-xr-x /etc/cron.d
+writable entries:
+/etc/cron.d/local-task

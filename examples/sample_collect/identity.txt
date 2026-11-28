@@ -1,0 +1,3 @@
+uid=1000(test) gid=1000(test) groups=1000(test),27(sudo)
+hostname: example-host
+Linux example-host 6.1.0-amd64 #1 SMP Debian 6.1.0-1 Debian 6.1.0-1 x86_64 GNU/Linux

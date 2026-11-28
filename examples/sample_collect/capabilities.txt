@@ -1,0 +1,1 @@
+/usr/bin/perl ioctl(0, TIOCSTI, ...) => ep capability

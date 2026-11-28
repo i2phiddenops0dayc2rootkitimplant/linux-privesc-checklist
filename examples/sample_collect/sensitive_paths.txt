@@ -1,0 +1,3 @@
+metadata only; contents not read
+absent: /etc/shadow
+mode: 600 /home/test/.ssh/id_ed25519

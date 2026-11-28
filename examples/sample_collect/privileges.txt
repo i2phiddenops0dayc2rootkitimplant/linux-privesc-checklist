@@ -1,0 +1,5 @@
+Matching Defaults entries for test on example-host:
+    env_reset, mail_badpass
+
+User test may run the following commands on example-host:
+    (ALL : ALL) NOPASSWD: /usr/bin/systemctl
